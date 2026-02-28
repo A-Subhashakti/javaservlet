@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body
+        {
+            font-family: Arial;
+        }
+
+        .container
+        {
+            width: 400px;
+            border: 2px solid black;
+            padding: 20px;
+            margin: 50px auto;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"]
+        {
+            width: 95%;
+            padding: 6px;
+            margin: 5px 0;
+        }
+
+        .buttons{
+            margin-top: 10px;
+        }
+
+        button{
+            padding: 6px 15px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <form action="register" method="post">
+
+        <label>Name</label><br>
+        <input type="text" name="name" required><br>
+
+        <label>Email</label><br>
+        <input type="email" name="email" required><br>
+
+        <label>Password</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label>Select Gender</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Course</label><br>
+        <input type="checkbox" name="course" value="Java"> Java
+        <input type="checkbox" name="course" value="Python"> Python
+        <input type="checkbox" name="course" value="JavaScript"> JavaScript
+        <br><br>
+
+        <input type="checkbox" required> Accept terms and conditions
+        <br><br>
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+
+    <br>
+    <a href="admin.html">Admin Login</a>
+
+</div>
+
+</body>
+</html>
